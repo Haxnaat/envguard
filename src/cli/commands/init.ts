@@ -3,7 +3,7 @@ import { resolve } from 'node:path';
 import type { CliFlags } from '../output.js';
 import { EXIT_FAIL, EXIT_OK, EXIT_USAGE, printError, printInfo, printJson } from '../output.js';
 
-const CONFIG_TEMPLATE = `import { defineConfig, env } from '@hasnat333/envguard';
+const CONFIG_TEMPLATE = `import { defineConfig, env } from 'typed-envguard';
 
 export default defineConfig({
   schema: {

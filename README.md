@@ -1,4 +1,4 @@
-# envguard
+# typed-envguard
 
 Environment variable validation, configuration management, and consistency tooling for Node.js.
 
@@ -7,17 +7,15 @@ TypeScript-first. Framework-agnostic. Minimal runtime dependencies (`jiti` for t
 ## Install
 
 ```bash
-npm install @hasnat333/envguard
+npm install typed-envguard
 ```
 
-Node.js **18+** required.
-
-> Published as `@hasnat333/envguard` because the unscoped name `envguard` is blocked by npm’s similarity rules (`env-guard`). The CLI binary remains `envguard`.
+Node.js **18+** required. The CLI binary is `envguard`.
 
 ## Quick start
 
 ```ts
-import { defineConfig, env } from '@hasnat333/envguard';
+import { defineConfig, env } from 'typed-envguard';
 
 const config = defineConfig({
   schema: {
@@ -90,7 +88,7 @@ Add a config file (or run `npx envguard init`):
 
 ```ts
 // envguard.config.ts
-import { defineConfig, env } from '@hasnat333/envguard';
+import { defineConfig, env } from 'typed-envguard';
 
 export default defineConfig({
   schema: {
