@@ -1,5 +1,5 @@
 {
-  "name": "typed-envguard",
+  "name": "envguardkit",
   "version": "1.0.0",
   "description": "Environment variable validation, configuration management, and consistency toolkit for Node.js",
   "type": "module",
