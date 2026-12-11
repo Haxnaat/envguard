@@ -1,5 +1,5 @@
 {
-  "name": "envguard",
+  "name": "@hasnat333/envguard",
   "version": "1.0.0",
   "description": "Environment variable validation, configuration management, and consistency toolkit for Node.js",
   "type": "module",
@@ -15,7 +15,7 @@
     "./package.json": "./package.json"
   },
   "bin": {
-    "envguard": "./dist/cli.js"
+    "envguard": "dist/cli.js"
   },
   "files": [
     "dist",
@@ -60,6 +60,9 @@
     "url": "https://github.com/Haxnaat/envguard/issues"
   },
   "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  },
   "dependencies": {
     "jiti": "^2.4.2"
   },

@@ -7,15 +7,17 @@ TypeScript-first. Framework-agnostic. Minimal runtime dependencies (`jiti` for t
 ## Install
 
 ```bash
-npm install envguard
+npm install @hasnat333/envguard
 ```
 
 Node.js **18+** required.
 
+> Published as `@hasnat333/envguard` because the unscoped name `envguard` is blocked by npm’s similarity rules (`env-guard`). The CLI binary remains `envguard`.
+
 ## Quick start
 
 ```ts
-import { defineConfig, env } from 'envguard';
+import { defineConfig, env } from '@hasnat333/envguard';
 
 const config = defineConfig({
   schema: {
@@ -88,7 +90,7 @@ Add a config file (or run `npx envguard init`):
 
 ```ts
 // envguard.config.ts
-import { defineConfig, env } from 'envguard';
+import { defineConfig, env } from '@hasnat333/envguard';
 
 export default defineConfig({
   schema: {
