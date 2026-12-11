@@ -1,4 +1,4 @@
-# node-envguard
+# environment-var-guard
 
 Environment variable validation, configuration management, and consistency tooling for Node.js.
 
@@ -7,7 +7,7 @@ TypeScript-first. Framework-agnostic. Minimal runtime dependencies (`jiti` for t
 ## Install
 
 ```bash
-npm install node-envguard
+npm install environment-var-guard
 ```
 
 Node.js **18+** required. The CLI binary is `envguard`.
@@ -15,7 +15,7 @@ Node.js **18+** required. The CLI binary is `envguard`.
 ## Quick start
 
 ```ts
-import { defineConfig, env } from 'node-envguard';
+import { defineConfig, env } from 'environment-var-guard';
 
 const config = defineConfig({
   schema: {
@@ -88,7 +88,7 @@ Add a config file (or run `npx envguard init`):
 
 ```ts
 // envguard.config.ts
-import { defineConfig, env } from 'node-envguard';
+import { defineConfig, env } from 'environment-var-guard';
 
 export default defineConfig({
   schema: {
